@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Birds of Prey",
+      "hasCanvas": false,
+      "bodyTextLen": 209,
+      "bodyTextHash": "fbb64c7286fc4c6769fb449bcc837e27f144bf8d2eae34dabc3a5253b5094e69",
+      "bodyTextPrefix": "European theater Birds of Prey Sign in to keep the book. Google ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Birds of Prey",
+      "hasCanvas": false,
+      "bodyTextLen": 209,
+      "bodyTextHash": "fbb64c7286fc4c6769fb449bcc837e27f144bf8d2eae34dabc3a5253b5094e69",
+      "bodyTextPrefix": "European theater Birds of Prey Sign in to keep the book. Google ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

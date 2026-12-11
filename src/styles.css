@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #100e0c;
+  --color-surface: #1a1714;
+  --color-surface-2: #26211b;
+  --color-fg: #ebe4d6;
+  --color-muted: #a39886;
+  --color-brass: #c6a15b;
+  --color-brass-2: #8c6e32;
+  --color-oxide: #b5523a;
+  --color-line: #3a342c;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-stencil: "Oswald", "Arial Narrow", sans-serif;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  html,
+  body {
+    height: 100%;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    overflow: hidden;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.hangar {
+  scrollbar-color: var(--color-brass-2) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hangar {
+    scroll-behavior: auto;
+  }
+}
